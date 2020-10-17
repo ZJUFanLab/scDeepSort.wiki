@@ -1,4 +1,4 @@
-Welcome to the scCATCH wiki!
+Welcome to the scDeepSort wiki!
 
 ### [Human tissues](https://github.com/ZJUFanLab/scDeepSort/wiki/Human_tissues)
 - list all tissue types on human
