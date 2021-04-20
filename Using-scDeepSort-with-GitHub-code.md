@@ -1,8 +1,59 @@
+[![dwonload pretrained models](https://img.shields.io/badge/download-pretrained%20models-orange)](https://github.com/ZJUFanLab/scDeepSort/releases/download/pretrained_model/pretrained.tar.gz)
+
+1. Download source codes of scDeepSort.
+2. Download pretrained models from the [release page](https://github.com/ZJUFanLab/scDeepSort/releases) and uncompress them.
 
 
+```
+tar -xzvf pretrained.tar.gz
+```
 
+After executing the above steps, the final scDeepSort tree should look like this:
+```
+ |- pretrained
+     |- human
+        |- graphs
+        |- statistics
+        |- models
+     |- mouse
+        |- graphs
+        |- statistics
+        |- models
+ |- test
+     |- human
+     |- mouse
+ |- train
+    |- human
+    |- mouse
+ |- map
+    |- human
+        |- map.xlsx
+    |- mouse
+        |- map.xlsx
+    |- celltype2subtype.xlsx
+ |- models
+    |- __init__.py
+    |- gnn.py
+ |- utils
+    |- __init__.py
+    |- preprocess.py
+    |- preprocess_internal.py
+ |- R
+    |- example_data.rds
+    |- geneinfo.rds
+ |- pre-process.R
+ |- predict.py
+ |- train.py
+ |- requirements.txt
+ |- README.md
+ |- LICENSE
+```
 
+# Dependency
+[![scipy-1.3.1](https://img.shields.io/badge/scipy-1.3.1-yellowgreen)](https://github.com/scipy/scipy) [![torch-1.4.0](https://img.shields.io/badge/torch-1.4.0-orange)](https://github.com/pytorch/pytorch) [![numpy-1.17.2](https://img.shields.io/badge/numpy-1.17.2-red)](https://github.com/numpy/numpy) [![pandas-0.25.1](https://img.shields.io/badge/pandas-0.25.1-lightgrey)](https://github.com/pandas-dev/pandas) [![dgl-0.4.3](https://img.shields.io/badge/dgl-0.4.3-blue)](https://github.com/dmlc/dgl) [![scikit__learn-0.22.2](https://img.shields.io/badge/scikit__learn-0.22.2-green)](https://github.com/scikit-learn/scikit-learn) [![xlrd-1.2.0](https://img.shields.io/badge/xlrd-1.2.0-yellow)](https://github.com/python-excel/xlrd)
 
+- Dependencies can also be installed using `pip install -r requirements.txt`
+- To use GPU, please install the gpu version of `dgl`, see [Install DGL](https://docs.dgl.ai/en/latest/install/index.html) for more details.
 
 ## Predict using pre-trained models
 
