@@ -4,7 +4,7 @@ Welcome to the scDeepSort wiki!
 
 ### [Using scDeepSort with GitHub code](https://github.com/ZJUFanLab/scDeepSort/wiki/Using-scDeepSort-with-GitHub-code)
 
-### [Human tissues](https://github.com/ZJUFanLab/scDeepSort/wiki/Human_tissues)
+### [Human tissues and cell types](https://github.com/ZJUFanLab/scDeepSort/wiki/Human-tissues-and-cell-types)
 - list all tissue types on human
 
 ### [Mouse tissues](https://github.com/ZJUFanLab/scDeepSort/wiki/Mouse_tissues)
