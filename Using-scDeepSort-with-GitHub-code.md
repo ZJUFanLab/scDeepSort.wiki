@@ -1,4 +1,4 @@
-[![dwonload pretrained models](https://img.shields.io/badge/download-pretrained%20models-orange)](https://github.com/ZJUFanLab/scDeepSort/releases/download/pretrained_model/pretrained.tar.gz)
+[![dwonload pretrained models](https://img.shields.io/badge/download-pretrained%20models-orange)](https://github.com/ZJUFanLab/scDeepSort/releases/download/scDeepSort/pretrained.tar.gz)
 
 1. Download source codes of scDeepSort.
 2. Download pretrained models from the [release page](https://github.com/ZJUFanLab/scDeepSort/releases) and uncompress them.
